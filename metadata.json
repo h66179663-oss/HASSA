@@ -1,0 +1,8 @@
+{
+  "name": "Hassan Portfolio",
+  "description": "Professional portfolio website for Hassan, a website developer offering simple and affordable websites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
